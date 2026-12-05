@@ -1,5 +1,16 @@
 # @linked.cm/messaging
 
+## 0.4.0
+
+### Minor Changes
+
+- [#10](https://github.com/linked-cm/messaging/pull/10) [`6553021`](https://github.com/linked-cm/messaging/commit/655302157c5912afb78146374043366f01f098e1) Thanks [@carlenmy](https://github.com/carlenmy)! - Support Linked Core 3. The messaging engine keeps its Linked package identity,
+  its `Messaging` seam, the in-memory store and the chat client unchanged.
+  `linkedOntology` is no longer exported, from either `@linked.cm/messaging/package`
+  or the root `@linked.cm/messaging` (which re-exports `./package`): Linked Core 3
+  removed it, and messaging has no ontology. Messaging 0.3.x remains available for
+  applications on Linked Core 2.
+
 ## 0.3.1
 
 ### Patch Changes
