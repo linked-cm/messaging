@@ -10,7 +10,6 @@ const registration = linkedPackage(messagingPackageName, {
 
 export const {
   getPackageShape,
-  linkedOntology,
   linkedShape,
   linkedUtil,
   packageExports,
